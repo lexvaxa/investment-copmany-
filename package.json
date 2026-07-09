@@ -1,0 +1,25 @@
+{
+  "name": "compocapitaladvisors",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Compo Capital Advisors — Capital Raising Firm & Merchant Bank",
+  "main": "api/index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/backend/server.js",
+    "dev": "node src/backend/server.js",
+    "build": "node scripts/build.js"
+  },
+  "author": "Compo Capital Advisors",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "compression": "^1.7.4",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "helmet": "^7.1.0"
+  }
+}
+
+

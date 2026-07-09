@@ -1,0 +1,20 @@
+# Vercel Ignore — Exclude files too large for deployment
+# Videos must be hosted externally (Vercel has 100MB deployment limit)
+src/frontend/images/*.mp4
+
+# Node modules
+node_modules/
+src/backend/node_modules/
+
+# Dev/temp files
+*.tmp
+screenshot_*.png
+screenshot_*.webp
+ffffffffffffffffff/
+
+# Dev scripts
+src/backend/download_*.js
+src/backend/test_*.js
+src/backend/find_*.js
+src/backend/parse_*.js
+src/backend/extract_*.js
